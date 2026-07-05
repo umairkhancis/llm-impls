@@ -1,6 +1,8 @@
 import re
 
-class SimpleTokenizerV2:
+from tokenizer import Tokenizer
+
+class SimpleTokenizerV2(Tokenizer):
         """Maintain a dictionary of tokens to IDs i.e. vocabulary and a dictionary of ID to token."""
         def __init__(self, vocabulary):
                 self.token_to_id = vocabulary
